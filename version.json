@@ -1,1 +1,1 @@
-{"apkUrl": "https://mahm9udm9hamed.github.io/scanpro-ai/scanpro-ai.apk", "notes": "إصدار 3.0.0: إعادة بناء كاملة بتصميم جديد، كشف حواف حي والتقاط تلقائي، قص بعدسة مكبرة ومغناطيس حواف، فلاتر بمعاينة ومقارنة قبل/بعد، أدوات PDF وOCR ومكتبة مستندات.", "versionCode": 11, "versionName": "3.0.0"}
+{"apkUrl": "https://mahm9udm9hamed.github.io/scanpro-ai/scanpro-ai.apk", "notes": "إصدار 3.0.1: إصلاح كشف القص — كشف متعدد الاستراتيجيات يميّز البطاقة فوق الورقة البيضاء ويرفض القص القطري الخاطئ، مع تقييم حواف ونسب أبعاد البطاقة وA4.", "versionCode": 12, "versionName": "3.0.1"}
